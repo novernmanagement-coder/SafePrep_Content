@@ -164,7 +164,7 @@ Now picture students in {place} finding you there.
 Over the next few weeks I'll show you a few simple ways to put your name on those pages. No pressure, and nothing you have to do today. I just wanted you to see what's possible first.
 
 Questions? Just reply. I read every one.",,,
-fsme-free-app,Group2-Free App,No,Proctor,Claim_Date,,,"{first}, we listened — your listing just got better","Over the past month we've been listening to proctors about the directory, especially since we added the ""Advertise Your Class"" feature.
+fsme-free-app,Group2-Free App,Yes,All,Claim_Date,2,Has_App,"{first}, we listened — your ServSafe directory listing just got better","Over the past month we've been listening to proctors about the directory, especially since we added the ""Advertise Your Class"" feature.
 
 Here's what we heard:
 1. You're busy and not always at your PC, so updating was inconvenient.
@@ -177,9 +177,10 @@ So we made a free app to manage your listing from your phone:
 - See your upcoming classes on a calendar, and who signed up
 - Your free bio: your photo, website, and a few words about you (it pops up right on your directory card)
 
-It's on iPhone now, with Android coming soon. Sign in with the email on your listing. No password needed.
+It's on iPhone now, with Android coming soon. Sign in with the email on your listing. No password needed. 
 
-Get the app: {app_link}",,Questions? Just reply.,,,
+{link:app_link}",,Questions? Just reply.,"On Android? You can do everything the app does right now with your private listing link: {claim_link}
+The app is on its way.",Claimed,
 topclasses-reachout-indiana,Campaign-Indiana Top Classes,Yes,All,Claim_Date,14,,A free spot to get ServSafe students sent your way,"Big news: we're launching a brand-new site in {place}, and we'd love to save you a spot on it.
 
 It's the first site of its kind, where students can compare ServSafe classes side by side, all in one place. They answer a few quick questions (online or in person, which exam, when they need it, English or Spanish), and we match them with the 3 providers who fit them best.
