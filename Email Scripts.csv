@@ -43,13 +43,14 @@ No cost, no catch. Confirm and update your listing here (one click):
 See your listing the way students see it: {listing_link}
 
 If you'd rather not be listed, reply and I'll remove you.",,,{link:whoweare},,
-outreach-2,Group1-Outreach #2,Yes,All,Outreach 2,10,Claimed,"{first}, is your {place} listing still current?","I emailed you a little while back about your free listing on Find a Proctor. It hasn't been confirmed yet, so I wanted to follow up.
+outreach-2,Group1-Outreach #2,Yes,All,Outreach 2,10,Claimed,"{first}, is your {place} listing still current?","I'm Gerald Miller, a ServSafe instructor and proctor for over 20 years. I emailed you a little while back about your free listing on Find a Proctor. It hasn't been confirmed yet, so I wanted to follow up.
 
 When students near {place} look for a ServSafe class or proctor, they usually book with whoever they can reach first, often one of the big national training companies. A confirmed listing puts you in front of them.
 
 Confirm your listing here. It takes less than a minute and it's free:
+👉 {me_link}
 
-👉 {claim_link}",,"No catch and nothing to buy. If you'd rather not be listed, just reply and I'll remove you.","Your listing is already live. See exactly what students see: {listing_link}
+No catch and nothing to buy. If you'd rather not be listed, just reply and I'll remove you.",,,"Your listing is already live. See exactly what students see: {listing_link}
 
 {link:whoweare}",,
 outreach-3,Group1-Outreach #3,Yes,All,Outreach 3,20,Claimed,"{first}, free new tools now available for ServSafe proctors","Our mission is to have a directory that rewards active ServSafe proctors and instructors. The site already ranks high on Google and gets more traffic every day, and students searching near you see active listings first. Here's what happens when you claim yours:
