@@ -53,7 +53,7 @@ Confirm your listing here. It takes less than a minute and it's free:
 No catch and nothing to buy. If you'd rather not be listed, just reply and I'll remove you.",,,"Your listing is already live. See exactly what students see: {listing_link}
 
 {link:whoweare}",,
-outreach-3,Group1-Outreach #3,Yes,All,Outreach 3,20,Claimed,"{first}, free new tools now available for ServSafe proctors","Our mission is to have a directory that rewards active ServSafe proctors and instructors. The site already ranks high on Google and gets more traffic every day, and students searching near you see active listings first. Here's what happens when you claim yours:
+outreach-3,Group1-Outreach #3,Yes,All,Outreach 3,10,Claimed,"{first}, how to get found by students in {place}""","Our mission is to have a directory that rewards active ServSafe proctors and instructors. More students find it every day, and students searching near you see active listings first. Here's what happens when you claim yours:
 
 • Your listing moves above unconfirmed ones
 • Add your certificate number to get the Verified badge and move up again
@@ -61,8 +61,7 @@ outreach-3,Group1-Outreach #3,Yes,All,Outreach 3,20,Claimed,"{first}, free new t
 • Post your class dates so students can see when you're available
 
 All free, and it takes one minute:
-
-👉 {claim_link}",,,"Whether you confirm or not, you'll stay in the directory. If you're no longer proctoring or teaching, just reply and we'll remove you.
+👉 {me_link}",,,"Whether you confirm or not, you'll stay in the directory. If you're no longer proctoring or teaching, just reply and we'll remove you.
 
 {link:whoweare}",,
 offer-ownpage,Group4-Upgrade Own Website,No,All,Preferred,14,Own_Page,"{first}, show up on Google too",You're at the top of Find a Proctor now. The next step is showing up when people search Google.,propremium,Want me to set it up? Just reply.,,,
