@@ -29,19 +29,20 @@ PREFERRED PLUS: $29.99/month (founding rate)
 If one extra student a month covers it, the rest is profit.",,"It takes two minutes to sign up. {link:preferred}
 
 Questions? Just reply.",,Claimed,
-outreach-1,Group1-Outreach #1,Yes,All,Outreach 1,0,Claimed,"{first}, your ServSafe listing in {place}","Are you satisfied with the ServSafe Proctor Directory?
+outreach-1,Group1-Outreach#1-NoClaim-FirstContact,Yes,All,Outreach 1,0,Claimed,"{first}, your ServSafe listing in {place}","Are you satisfied with the ServSafe Proctor Directory?
 
-Students looking for certification often need a little more than a list of alphabetical names. They want to know who's active, who teaches nearby, and when classes are available.
+Students looking for certification often need more than an alphabetical list of names. They want to know who's active, who teaches nearby, and when classes are available.
 
 I'm Gerald Miller, a ServSafe instructor and proctor for over 20 years. I built the Find a Proctor directory so the active ServSafe instructors and proctors are the ones students notice.
 
-Confirmed listings get an ""Active"" badge and show above unconfirmed ones in search results. Add your ServSafe Instructor/Proctor certificate number when you confirm and you'll get a ""Verified"" badge instead, which puts you above Active listings too.
+Right now, you're just one name in the Find a Proctor directory. Confirm your listing and you move up in searches near you. Add your ServSafe certificate number and you move up again, with a ""Verified"" badge.
 
-Confirm your listing here (one click):
+No cost, no catch. Confirm and update your listing here (one click):
+👉 {claim_link}
 
-👉 {claim_link}",,"No cost, no catch. If you'd rather not be listed, reply and I'll remove you.
+See your listing the way students see it: {listing_link}
 
-See your listing the way students see it: {listing_link}",{link:whoweare},,
+If you'd rather not be listed, reply and I'll remove you.",,,{link:whoweare},,
 outreach-2,Group1-Outreach #2,Yes,All,Outreach 2,10,Claimed,"{first}, is your {place} listing still current?","I emailed you a little while back about your free listing on Find a Proctor. It hasn't been confirmed yet, so I wanted to follow up.
 
 When students near {place} look for a ServSafe class or proctor, they usually book with whoever they can reach first, often one of the big national training companies. A confirmed listing puts you in front of them.
