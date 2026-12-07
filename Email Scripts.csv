@@ -1,9 +1,14 @@
 Script_ID,Name,Active,Role,Trigger,Wait_Days,Skip_If_Has,Subject,Opening,Blocks,Closing,PS,Only_If_Has,Only_In
-welcome-proctor,Group2-Welcome (Proctor),Yes,Proctor,Claim_Date,1,,"{first}, you're confirmed on Find a Proctor","Thanks for confirming your Find a Proctor listing. It helps us keep the directory accurate, so students searching in {place} find proctors who are actually active.
+welcome-proctor,Group2-Welcome (Proctor),Yes,Proctor,Claim_Date,1,,"{first}, you're live on Find a Proctor","Thanks for adding your listing to Find a Proctor. It helps students searching in {place} find proctors who are actually active.
 
-As a proctor, most of your business comes from one moment: a student or manager searches near {place} and calls the first name they trust. Here's how to be that name:",verified-badge,"Second, keep your exam dates current. Listings with upcoming dates get the calls, because students can see you're available. You can update yours anytime here: {claim_link}
+As a proctor, most of your business comes from one moment: a student or manager searches near {place} and calls the proctor they trust. Two free things make that you:
 
-Questions? Just hit reply. I read every one.",,,
+First, add your ServSafe certificate number to your listing, if you haven't already. It's the number after CERTIFICATE NO. on your Proctor certificate. It puts a Verified badge on your card and moves you above unverified listings, so students know you're certified. The number itself is never shown.
+
+Second, keep your exam dates current. Listings with upcoming dates get the calls, because students can see you're available. Update yours anytime, from your phone or any browser:
+
+Get the app: https://apps.apple.com/us/app/fsme-scheduler/id6836046673
+Or from any browser: {me_link}",,Questions? Just hit reply. I read every one.,{link:whoweare},,
 welcome-instructor,Group2-Welcome (Instructor),Yes,Instructor,Claim_Date,1,,"{first}, you're confirmed on Find a Proctor","Thanks for confirming your Find a Proctor listing. It keeps the directory accurate, so students searching in {place} find instructors who are actually active.
 
 Students pick the class they can see. Two free things put yours in front of them:",verified-badge,"Second, post your upcoming classes. Your dates show right on your card, so students can see when you teach before they call. Add or update them anytime here: {me_link}
