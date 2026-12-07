@@ -132,14 +132,16 @@ Two quick tips:
 Add or change dates anytime:",,"{claim_link}
 
 See your card the way students see it: {listing_link}",,Classes; Claimed,
-after-claimed-email1a-2,Group2-Classes #2,No,Instructor,Claim_Date,12,Classes,"{first}, students in {place} could be looking for you","Most students searching for a ServSafe class already have a deadline: a new job, a health inspection, a manager who needs certified staff by a certain date.
+after-claimed-email1a-2,Group2-Classes#2-Instructor,No,Instructor,Claim_Date,20,Classes,"{first}, students in {place} could be looking for you","Most students searching for a ServSafe class already have a deadline: a new job, a health inspection, a manager who needs certified staff by a certain date.
 
 They look for a date that works and book it. If they can’t find one on your card, they book with someone else, even if you’re the better fit.
 
 Posting your next dates is free and takes about a minute. Once they’re up, your card answers the first question every student asks.
 
-Add your dates here:",,"{claim_link}
+Add your dates from your phone or any browser:
 
+Get the app: https://apps.apple.com/us/app/fsme-scheduler/id6836046673
+Or from any browser: {me_link}",,"
 See your card the way students see it: {listing_link}",,Claimed,
 after-claimed-email1a-3,Group2-Classes #3,No,Instructor,Claim_Date,25,Classes,"{first}, still offering ServSafe in {place}?","Quick check-in on your Find a Proctor listing.
 
