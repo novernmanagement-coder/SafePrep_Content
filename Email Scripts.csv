@@ -95,15 +95,18 @@ The hard part is that having a website and getting students from it are two diff
 That's why many instructors use Food Safety Made Easy alongside the site they already have. We build you a page made to show up when students search for you and for ServSafe classes and exams in {place}, with your classes and online sign-up built in. Keep your current site, link the two together, and give students one more way to find you.",propremium,"Here's everything that's included: {link:website_pdf}
 
 Want to see what yours would look like? Just reply.",We can usually have your page live in less than two weeks.,Claimed; Site_Type=Social Media Only|Google/Yelp Profile Only|No ServSafe on Site,
-after-claimed-email1b,Group2-Classes #1b (posted),No,All,Claim_Date,5,,"{first}, your classes are showing in {place}","Thanks for confirming your Find a Proctor listing and posting your dates.
+after-claimed-email1b,Group2-Classes #1b (posted),No,All,Claim_Date,5,,"{first}, your classes are showing in {place}","Thanks for adding your listing to Find a Proctor and posting your dates.
 
 They're now showing right on your card, so students can see when you're available without calling or emailing first. That's the first thing most of them ask: ""When is your next class?"" Now the answer is right there.
 
 Two quick tips:
 - Keep your dates a few weeks out. Listings with nothing upcoming look inactive.
-- Only upcoming dates show on your card, so you just need to keep adding new ones.
+- Only upcoming dates show on your card. Set a class to repeat weekly or monthly and it keeps itself filled.
 
-Add or change dates anytime:",,"{me_link}
+Add or change dates anytime, from your phone or any browser:
+
+Get the app: https://apps.apple.com/us/app/fsme-scheduler/id6836046673
+Or from any browser: {me_link}",,"{me_link}
 
 See your card the way students see it: {listing_link}",,Classes; Claimed,
 after-claimed-email1a-2,Group2-Classes#2-Instructor,No,Instructor,Claim_Date,20,Classes,"{first}, students in {place} could be looking for you","Most students searching for a ServSafe class already have a deadline: a new job, a health inspection, a manager who needs certified staff by a certain date.
