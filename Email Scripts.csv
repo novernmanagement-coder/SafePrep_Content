@@ -118,8 +118,7 @@ Posting your next dates is free and takes about a minute. Once they’re up, you
 Add your dates from your phone or any browser:
 
 Get the app: https://apps.apple.com/us/app/fsme-scheduler/id6836046673
-Or from any browser: {me_link}",,"
-See your card the way students see it: {listing_link}",,Claimed,
+Or from any browser: {me_link}",,See your card the way students see it: {listing_link},,Claimed,
 after-claimed-email1a-3,Group2-Classes#3-Instructor,No,Instructor,Claim_Date,25,Classes,"{first}, still offering ServSafe in {place}?","Quick check-in on your Find a Proctor listing.
 
 If you're still teaching or testing, adding your next date or two is the easiest way to get students calling you instead of the next name on the list. It's free and takes about a minute:
@@ -130,32 +129,26 @@ Or from any browser: {me_link}
 Stopped offering public classes? Switch Classes off on that same page, and students won't be left waiting.
 
 Questions? Just reply.",,,,Claimed,
-after-adv-email1a,Group3-#0 Income Talk,No,All,Claim_Date,25,,"{first}, what is one additional ServSafe student worth to your business?","Most would agree that finding students is the hardest part of the job. It can also be the most frustrating.
+after-adv-email1a,Group3-#1-Claimed-OneStudent,No,All,Claim_Date,30,Preferred; Preferred_Plus; Top_Dawg; Package; Codes; Own_Page,"{first}, what is one additional ServSafe student worth to your business?","Most would agree that finding students is the hardest part of the job. It can also be the most frustrating.
 
-I've often thought about what one more student every week would mean. Depending on where you work, a ServSafe class or exam brings in $70 to $180 per student. One extra a week can easily add hundreds of dollars a month to your business.
+So here's some simple math. Depending on where you work, a ServSafe class or exam brings in $70 to $180 per student.
 
-We all know this. That's why so many of us spend money on:
+One more student a week is roughly $300 to $780 a month.
+Over a year, that's $3,600 to $9,300.
 
-Websites
-SEO
-Google Ads
-Facebook Ads
-Direct mail
-Local marketing
+We all know this. That's why so many of us spend money on websites, SEO, Google Ads, Facebook and direct mail. All for the chance to reach one more student.
 
-All for the chance to reach one more student.
+But the students are already out there looking. They can't choose you if they don't find you.
 
-Here's what I've learned: the students are already out there. Being visible to them is the hard part. They can't choose you if they don't find you.
+The free way to start is to keep your dates posted, so you're the one they can book:
 
-So I stopped spending more on ads and started building local ServSafe pages that students already find when they search. Many of them now rank near the top of Google, in markets where others pay $2 to $3 a click to show up in the same spot.
+{button:Post my dates|{me_link}}
 
-Not every page brings in a flood of traffic. But if a page brings in just one extra student a month, it's a profit center.",,"See for yourself. Search ""ServSafe classes Boise ID,"" ""ServSafe classes Lexington KY"" or ""ServSafe classes Fort Lauderdale FL"" and see where we show up.
+Or do it from your phone with our free app (iPhone now, Android coming soon):
+https://apps.apple.com/us/app/fsme-scheduler/id6836046673
 
-Now picture students in {place} finding you there.
-
-Over the next few weeks I'll show you a few simple ways to put your name on those pages. No pressure, and nothing you have to do today. I just wanted you to see what's possible first.
-
-Questions? Just reply. I read every one.",,,
+",,"
+",,,
 fsme-free-app,Group2-Claimed-GetTheApp,No,All,Claim_Date,10,Has_App,"{first}, we listened — your ServSafe directory listing just got better","Over the past month we've been listening to proctors about the directory, especially since we added the ""Advertise Your Class"" feature.
 
 Here's what we heard:
