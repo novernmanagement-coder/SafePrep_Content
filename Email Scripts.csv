@@ -275,15 +275,20 @@ Spots go in the order applications come in.
 Gerald Miller
 Food Safety Made Easy
 foodsafetymadeeasy.com",,,,,46204:40
-after-claimed-proctor-1,Group2-Proctor #1,Yes,Proctor,Claim_Date,5,,"{first}, why let someone else collect the ServSafe training fees?","When a student needs a class or study help before their exam, most proctors send them to an instructor. That instructor collects the training money, and sometimes the exam fee too.
+after-claimed-proctor-1,Group2-Classes#1-Proctor,No,Proctor,Claim_Date,5,,"{first}, why let someone else collect the ServSafe training fees?","When a student needs a class or study help before their exam, most proctors send them to an instructor. That instructor collects the training money, and sometimes the exam fee too.
 
 Here's something most proctors don't know: in most states, you don't need an instructor certification to help students prepare. Only the exam has to be proctored, and that's already you.
 
-So keep that student. We offer online ServSafe study tools you can provide to your own students, our online class and the SafePrep study app, so the training money stays with you.
+So keep that student. We offer online ServSafe study tools you can provide to your own students, our Online Tutorial and the SafePrep study app, so the training money stays with you.
 
 See the study tools and prices here. Order one code at a time, as you need them:
 
-👉 https://foodsafetymadeeasy.com/proctor-store.php",,,,Claimed,
+👉 https://foodsafetymadeeasy.com/proctor-store.php",,"One more thing: post your exam dates so students can book you directly. It takes a minute, from your phone or any browser:
+
+Get the app: https://apps.apple.com/us/app/fsme-scheduler/id6836046673
+Or from any browser: {me_link}
+
+Questions? Just reply.",,Claimed,
 outreach-4,Group1-Outreach#4-NoClaim-GetTheApp,Yes,All,Outreach 4,20,Claimed; Has_App,"{first}, manage your ServSafe listing from your phone","We listened. You wanted an easier way to update your classes, so we built the FSME Scheduler app. Update your classes and listing anytime, anywhere, right from your phone.
 
 - Post your class or exam dates, and repeat them weekly or monthly with one tap
