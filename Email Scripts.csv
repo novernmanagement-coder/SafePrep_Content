@@ -274,16 +274,16 @@ Or from any browser: {me_link}
 
 Questions? Just reply.",,,,Claimed,
 g3-see-it,Group3-#2-Claimed-SeeIt,No,All,Claim_Date,35,,,,,,,,
-g3-atlanta-compare,Group3-Atlanta Compare Page,No,Instructor,Campaign:2026-12-14,0,,"{first}, we'd like to put you on our Atlanta page","We'd like to put you on our Atlanta page, free for 3 months.
+g5-atlanta-compare,Group5-Atlanta Compare (Claimed),No,All,Campaign:2026-12-14,0,,"{first}, we'd like to put you on our Atlanta page","We'd like to put you on our Atlanta page, free for 3 months.
 
 It's called Food Safety Classes Near Me. A student answers three quick questions (in person or online, how soon they need it, classroom or a location near them), and the page shows them a few classes side by side.
 
 When a student picks you, they come straight to you. You set up the class with the student and keep 100% of the money.
 
-The only thing I need from you is to keep your class list current. That's what students see first, so it's what gets you picked.
-
 Here's how the page works, using Indianapolis as the example:
 https://foodsafetyclassesnearme.com/Indianapolis-IN/
+
+The only thing I need from you is to keep your class list current. That's what students see first, so it's what gets you picked.
 
 To update your classes, log in here:
 {me_link}
@@ -291,3 +291,22 @@ To update your classes, log in here:
 Or, if you've downloaded our free FSME Scheduler app (iPhone), just post your classes from your phone and they show up automatically.
 
 If you'd rather not be on it, just reply and let me know.",,,,Claimed,30303:40
+g5-atlanta-compare-unclaimed,Group5-Atlanta Compare (Unclaimed),No,All,Campaign:2026-12-14,0,Claimed; PreBounced,"{first}, we'd like to put you on our Atlanta page","We'd like to put you on our Atlanta page, free for 3 months.
+
+It's called Food Safety Classes Near Me. A student answers three quick questions (in person or online, how soon they need it, classroom or a location near them), and the page shows them a few classes side by side.
+
+When a student picks you, they come straight to you. You set up the class with the student and keep 100% of the money.
+
+Here's how the page works, using Indianapolis as the example:
+https://foodsafetyclassesnearme.com/Indianapolis-IN/
+
+Two quick steps and you're on:
+
+1. Claim your free Find a Proctor listing:
+{claim_link}
+
+2. Post your upcoming classes and keep them current. That's what students see first, so it's what gets you picked.
+
+You can do both from any browser, or from your phone with our free FSME Scheduler app (iPhone): https://apps.apple.com/us/app/fsme-scheduler/id6836046673
+
+If you'd rather not be on it, just reply and let me know.",,,,,30303:40
