@@ -21,7 +21,7 @@ When we built the directory, some listings got an approximate ZIP code. Since st
 
 Right now your listing shows {place} {zip}. One tap confirms it, or lets you fix it:
 {zip_link}",,"That's it. No login, about ten seconds",,Claimed,,
-offer-preferred,Group3-Offer #1 Preferred + Plus,No,All,Claim_Date,40,Preferred; Preferred_Plus; Own_Page,"{first}, two ways to be the name students see in {place}","A couple of weeks ago I showed you the local ServSafe pages students find on Google. Here are the two ways to put your name in front of those students:
+offer-preferred,Group3-Offer #1 Preferred + Plus,No,All,Claim_Date,40,Preferred; Preferred_Plus; Own_Page,"{first}, two ways to be the name students see in {place}","A couple of weeks ago I showed you the local ServSafe sites students find on Google. Here are the two ways to put your name in front of those students:
 
 PREFERRED: $9.99/month (or $99.99/year, two months free)
 - Top of Find a Proctor when students search near you
@@ -29,7 +29,7 @@ PREFERRED: $9.99/month (or $99.99/year, two months free)
 - You show up before every listing that isn't Preferred
 
 PREFERRED PLUS: $29.99/month (founding rate)
-- Everything in Preferred, plus- Your card on our ServSafe class page for {place} or your nearest city, the page students find on Google
+- Everything in Preferred, plus- Your card on our ServSafe class site for {place} or your nearest city, the site students find on Google
 - Only 3 spots per city, first come first served
 
 If one extra student a month covers it, the rest is profit.",,"It takes two minutes to sign up. {link:preferred}
@@ -79,23 +79,23 @@ brochure,Group3-Offer #3 Own Website (A),No,All,Claim_Date,60,Own_Page,"{first},
 
 Here's the catch: most students who find you online won't call or email. They want to pick a date and sign up on the spot, often late at night when they finally get around to it. If they can't, they keep searching until they find someone they can book.
 
-The fix doesn't take a new website or a developer. We build you your own page, made to show up when students search ""ServSafe classes {place},"" with your classes and online booking built in. Link it from the site you already have, and students can sign up any time of day.",propremium,"Here's everything that's included: {link:website_pdf}
+The fix doesn't take rebuilding your website or hiring a developer. We build you your own site, made to show up when students search ""ServSafe classes {place},"" with your classes and online booking built in. Link it from the site you already have, and students can sign up any time of day.",propremium,"Here's everything that's included: {link:website_pdf}
 
-Want to see what it would look like with your classes on it? Just reply.",We can usually have your city page live in less than two weeks. Imagine waking up to new class registrations already waiting in your inbox.,Claimed; Site_Type=Brochure W/Contact Form|Brochure No Contact,,
+Want to see what it would look like with your classes on it? Just reply.",We can usually have your city site live in less than two weeks. Imagine waking up to new class registrations already waiting in your inbox.,Claimed; Site_Type=Brochure W/Contact Form|Brochure No Contact,,
 has-no-website,Group3-Offer #3 Own Website (B),No,All,Claim_Date,60,Own_Page,"{first}, a website without building a website","Most students look a class up online before they ever call or email. If there's nothing to find, they usually book with someone they can find.
 
 The trouble is, a website is expensive to build and a hassle to keep up. Most ServSafe instructors and proctors don't have the time, and I don't blame them.
 
-So we build it for you. Your own page, made to show up when students search for you and for ServSafe classes and exams in {place}. Your classes, online sign-up, your bio and reviews, all kept up to date for you. No developer, no hosting, nothing to maintain.",propremium,"Here's everything that's included: {link:website_pdf}
+So we build it for you. Your own site, made to show up when students search for you and for ServSafe classes and exams in {place}. Your classes, online sign-up, your bio and reviews, all kept up to date for you. No developer, no hosting, nothing to maintain.",propremium,"Here's everything that's included: {link:website_pdf}
 
-Want to see what yours would look like? Just reply.","We can usually have your city page live in less than two weeks. No startup costs, no developer to hire, and no website to maintain.",Claimed; Website=,,
+Want to see what yours would look like? Just reply.","We can usually have your city site live in less than two weeks. No startup costs, no developer to hire, and no website to maintain.",Claimed; Website=,,
 website_new_revenue_stream,Group3-Offer #3 Own Website (C),No,All,Claim_Date,60,Own_Page,"{first}, is your website bringing you students?","Having a website tells me you know how much it matters to be found online. Whether you built it yourself or paid someone, you invested in it.
 
 The hard part is that having a website and getting students from it are two different things. Google doesn't rank a site because it looks good. It ranks the pages that best match what a student is searching for, like ""ServSafe exam {place}.""
 
-That's why many instructors use Food Safety Made Easy alongside the site they already have. We build you a page made to show up when students search for you and for ServSafe classes and exams in {place}, with your classes and online sign-up built in. Keep your current site, link the two together, and give students one more way to find you.",propremium,"Here's everything that's included: {link:website_pdf}
+That's why many instructors use Food Safety Made Easy alongside the site they already have. We build you a site made to show up when students search for you and for ServSafe classes and exams in {place}, with your classes and online sign-up built in. Keep your current site, link the two together, and give students one more way to find you.",propremium,"Here's everything that's included: {link:website_pdf}
 
-Want to see what yours would look like? Just reply.",We can usually have your page live in less than two weeks.,Claimed; Site_Type=Social Media Only|Google/Yelp Profile Only|No ServSafe on Site,,
+Want to see what yours would look like? Just reply.",We can usually have your site live in less than two weeks.,Claimed; Site_Type=Social Media Only|Google/Yelp Profile Only|No ServSafe on Site,,
 after-claimed-email1b,Group2-Classes #1b (posted),No,All,Claim_Date,5,,"{first}, your classes are showing in {place}","Thanks for adding your listing to Find a Proctor and posting your dates.
 
 They're now showing right on your card, so students can see when you're available without calling or emailing first. That's the first thing most of them ask: ""When is your next class?"" Now the answer is right there.
@@ -170,35 +170,35 @@ It's on iPhone and Android. Sign in with the email on your listing. No password 
 Android: https://play.google.com/store/apps/details?id=com.geraldmiller.fsmeproctor",,Questions? Just reply.,"P.S. On Android, or rather use a computer? You can do everything the app does right here: {me_link}",Claimed,,
 top5-birmingham-claimed,Group3-Offer #2 Comparison Page,No,All,Claim_Date,14,,"{first}, 3 free months on FoodSafetyClassesNearMe.com","Thanks for claiming your Find a Proctor listing. Because you did, you're one of the first I'm telling about this.
 
-I'm building a new page for students searching for ServSafe classes in Birmingham. Instead of a long list of names, it shows the top 5 classes that fit what each student wants: in person, how soon they need it, what language.
+I'm building a new site for students searching for ServSafe classes in Birmingham. Instead of a long list of names, it shows the top 5 classes that fit what each student wants: in person, how soon they need it, what language.
 
-The Birmingham page goes live on or before January 1. There are only 5 spots, and the first 5 who sign up get their spot free for their first three months. Your free months start when the page goes live, not when you sign up.
+The Birmingham site goes live on or before January 1. There are only 5 spots, and the first 5 who sign up get their spot free for their first three months. Your free months start when the site goes live, not when you sign up.
 
 You've already done the first step. To qualify you also need to:
 - Offer ServSafe classes
 - Keep your upcoming classes listed and up to date
 
-Students on this page are ready to book, and the first thing they look for is your next class date. A spot with no upcoming classes goes to the next instructor in line.",,"Add your classes here:
+Students on this site are ready to book, and the first thing they look for is your next class date. A spot with no upcoming classes goes to the next instructor in line.",,"Add your classes here:
 {claim_link}
 
-Once they're up, reply to this email and I'll hold your spot. When all 5 are taken, the Birmingham page is full, and spots fill before January 1.",,Claimed,35203:30,
+Once they're up, reply to this email and I'll hold your spot. When all 5 are taken, the Birmingham site is full, and spots fill before January 1.",,Claimed,35203:30,
 g1-indy-compare,Group1-Indy Compare Invite,Yes,All,Outreach 1,0,Claimed; PreBounced,"{first}, a new way for Indianapolis students to find your ServSafe class","I'm building something new for ServSafe instructors, and Indianapolis is the first city.
 
-It's called Food Safety Classes Near Me. A student answers three quick questions (in person or online, how soon they need it, classroom or a location near them), and the page shows them a few classes side by side: next date, price, location and what's included. They pick one and contact you directly.
+It's called Food Safety Classes Near Me. A student answers three quick questions (in person or online, how soon they need it, classroom or a location near them), and the site shows them a few classes side by side: next date, price, location and what's included. They pick one and contact you directly.
 
-The Indianapolis page is live now, so you can see exactly how it works:
+The Indianapolis site is live now, so you can see exactly how it works:
 https://foodsafetyclassesnearme.com/Indianapolis-IN/
 
-Please look around, but don't book a class or send a request. It's a live page, and real instructors get those.
+Please look around, but don't book a class or send a request. It's a live site, and real instructors get those.
 
 I'd like you on it.
 
 - Free for the first 3 months. No cost and no obligation.
-- Only 3 instructors per page.
+- Only 3 instructors per city.
 - Every student who picks you comes to you, and you keep 100% of what they pay.
 - You get an email with the student's name, phone and when they need their class.
 
-Here's how to get on the page:
+Here's how to get on the site:
 
 1. Claim your free listing on Find a Proctor:
 {claim_link}
@@ -208,7 +208,7 @@ Here's how to get on the page:
 3. Fill out the application. It takes about two minutes. You'll find the details and the application here:
 https://foodsafetyclassesnearme.com/
 
-Since this is a beta test, I'm asking everyone on the page to keep their class dates current. Students see your next class date first, so an up-to-date schedule is what gets you picked. To update your classes anytime, enter your email here and we'll send you your personal link:
+Since this is a beta test, I'm asking everyone on the site to keep their class dates current. Students see your next class date first, so an up-to-date schedule is what gets you picked. To update your classes anytime, enter your email here and we'll send you your personal link:
 https://foodsafetymadeeasy.com/?fsme_manage=1
 
 Spots go in the order applications come in.
@@ -279,10 +279,10 @@ Or from any browser: {me_link}
 
 Questions? Just reply.",,,,Claimed,,
 g3-see-it,Group3-#2-Claimed-SeeIt,No,All,Claim_Date,35,,,,,,,,,
-g5-atlanta-compare,Group5-Atlanta Compare (Claimed),Yes,All,Campaign:2026-12-14,0,,"{first}, in the Christmas spirit: free for you","Ever thought you could be on a Google-ranking page for students looking for ServSafe classes in Atlanta? We're about ready to launch one for Atlanta. Here's the Indianapolis page so you can see how it works:
+g5-atlanta-compare,Group5-Atlanta Compare (Claimed),Yes,All,Campaign:2026-12-14,0,,"{first}, in the Christmas spirit: free for you","Ever thought you could be on a Google-ranking site for students looking for ServSafe classes in Atlanta? We're about ready to launch one for Atlanta. Here's the Indianapolis site so you can see how it works:
 https://foodsafetyclassesnearme.com/Indianapolis-IN/
 
-Within 30 days of launch, the Atlanta page should be one of the top sites students find when they search for a class in Atlanta.
+Within 30 days of launch, the Atlanta site should be one of the top ones students find when they search for a class in Atlanta.
 
 For the next 3 months, we want you to be the one students pay. When a student picks you, they come straight to you. You set up the class with them and keep 100% of the money.
 
@@ -296,10 +296,10 @@ Update your classes here:
 Or post them from your phone with our free FSME Scheduler app (iPhone): https://apps.apple.com/us/app/fsme-scheduler/id6836046673
 
 If you'd rather not be on it, just reply and let me know.",,,,Claimed,30303:40,
-g5-atlanta-compare-unclaimed,Group5-Atlanta Compare (Unclaimed),Yes,All,Campaign:2026-12-14,0,Claimed; PreBounced,"{first}, in the Christmas spirit: free for you","Ever thought you could be on a Google-ranking page for students looking for ServSafe classes in Atlanta? We're about ready to launch one for Atlanta. Here's the Indianapolis page so you can see how it works:
+g5-atlanta-compare-unclaimed,Group5-Atlanta Compare (Unclaimed),Yes,All,Campaign:2026-12-14,0,Claimed; PreBounced,"{first}, in the Christmas spirit: free for you","Ever thought you could be on a Google-ranking site for students looking for ServSafe classes in Atlanta? We're about ready to launch one for Atlanta. Here's the Indianapolis site so you can see how it works:
 https://foodsafetyclassesnearme.com/Indianapolis-IN/
 
-Within 30 days of launch, the Atlanta page should be one of the top sites students find when they search for a class in Atlanta.
+Within 30 days of launch, the Atlanta site should be one of the top ones students find when they search for a class in Atlanta.
 
 For the next 3 months, we want you to be the one students pay. When a student picks you, they come straight to you. You set up the class with them and keep 100% of the money.
 
