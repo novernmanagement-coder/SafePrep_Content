@@ -21,20 +21,6 @@ When we built the directory, some listings got an approximate ZIP code. Since st
 
 Right now your listing shows {place} {zip}. One tap confirms it, or lets you fix it:
 {zip_link}",,"That's it. No login, about ten seconds",,Claimed,,
-offer-preferred,Group3-Offer #1 Preferred + Plus,No,All,Claim_Date,40,Preferred; Preferred_Plus; Own_Page,"{first}, two ways to be the name students see in {place}","A couple of weeks ago I showed you the local ServSafe sites students find on Google. Here are the two ways to put your name in front of those students:
-
-PREFERRED: $9.99/month (or $99.99/year, two months free)
-- Top of Find a Proctor when students search near you
-- Gold Preferred badge on your card
-- You show up before every listing that isn't Preferred
-
-PREFERRED PLUS: $29.99/month (founding rate)
-- Everything in Preferred, plus- Your card on our ServSafe class site for {place} or your nearest city, the site students find on Google
-- Only 3 spots per city, first come first served
-
-If one extra student a month covers it, the rest is profit.",,"It takes two minutes to sign up. {link:preferred}
-
-Questions? Just reply.",,Claimed,,
 outreach-1,Group1-Outreach#1-NoClaim-FirstContact,Yes,All,Outreach 1,0,Claimed,"{first}, your ServSafe listing in {place}","Are you satisfied with the ServSafe Proctor Directory?
 
 Students looking for certification often need more than an alphabetical list of names. They want to know who's active, who teaches nearby, and when classes are available.
@@ -75,59 +61,6 @@ offer-preferred-codes,Group4-Upgrade Preferred (code buyers),No,All,Codes,14,Pre
 preferred-live,Group4-Preferred Is Live,No,All,Preferred,0,Preferred; Preferred_Plus; Own_Page,"{first}, you're now a Preferred listing","Your Preferred listing is live. Students searching near {place} now see you at or near the top of the list, with the gold Preferred badge. Search your ZIP on {link:find}",,"Thanks for being part of Food Safety Made Easy, your personal resource platform. If anything on your listing needs changing, just reply.","Have you tried the SafePrep app? It's a full ServSafe Manager curriculum app your students can use to prepare for class or study on their own. Want to try it free? Just reply and I'll send you a redemption code.
 - {link:safeprep-ios}
 - {link:safeprep-android}",,,
-brochure,Group3-Offer #3 Own Website (A),No,All,Claim_Date,60,Own_Page,"{first}, can students book your ServSafe class without calling or emailing?","Your website does a good job of telling students who you are and how to reach you.
-
-Here's the catch: most students who find you online won't call or email. They want to pick a date and sign up on the spot, often late at night when they finally get around to it. If they can't, they keep searching until they find someone they can book.
-
-The fix doesn't take rebuilding your website or hiring a developer. We build you your own site, made to show up when students search ""ServSafe classes {place},"" with your classes and online booking built in. Link it from the site you already have, and students can sign up any time of day.",propremium,"Here's everything that's included: {link:website_pdf}
-
-Want to see what it would look like with your classes on it? Just reply.",We can usually have your city site live in less than two weeks. Imagine waking up to new class registrations already waiting in your inbox.,Claimed; Site_Type=Brochure W/Contact Form|Brochure No Contact,,
-has-no-website,Group3-Offer #3 Own Website (B),No,All,Claim_Date,60,Own_Page,"{first}, a website without building a website","Most students look a class up online before they ever call or email. If there's nothing to find, they usually book with someone they can find.
-
-The trouble is, a website is expensive to build and a hassle to keep up. Most ServSafe instructors and proctors don't have the time, and I don't blame them.
-
-So we build it for you. Your own site, made to show up when students search for you and for ServSafe classes and exams in {place}. Your classes, online sign-up, your bio and reviews, all kept up to date for you. No developer, no hosting, nothing to maintain.",propremium,"Here's everything that's included: {link:website_pdf}
-
-Want to see what yours would look like? Just reply.","We can usually have your city site live in less than two weeks. No startup costs, no developer to hire, and no website to maintain.",Claimed; Website=,,
-website_new_revenue_stream,Group3-Offer #3 Own Website (C),No,All,Claim_Date,60,Own_Page,"{first}, is your website bringing you students?","Having a website tells me you know how much it matters to be found online. Whether you built it yourself or paid someone, you invested in it.
-
-The hard part is that having a website and getting students from it are two different things. Google doesn't rank a site because it looks good. It ranks the pages that best match what a student is searching for, like ""ServSafe exam {place}.""
-
-That's why many instructors use Food Safety Made Easy alongside the site they already have. We build you a site made to show up when students search for you and for ServSafe classes and exams in {place}, with your classes and online sign-up built in. Keep your current site, link the two together, and give students one more way to find you.",propremium,"Here's everything that's included: {link:website_pdf}
-
-Want to see what yours would look like? Just reply.",We can usually have your site live in less than two weeks.,Claimed; Site_Type=Social Media Only|Google/Yelp Profile Only|No ServSafe on Site,,
-after-adv-email1a,OLD-Group3-#1-Claimed-OneStudent,No,All,Claim_Date,30,Preferred; Preferred_Plus; Top_Dawg; Package; Codes; Own_Page,"{first}, what is one additional ServSafe student worth to your business?","Most would agree that finding students is the hardest part of the job. It can also be the most frustrating.
-
-So here's some simple math. Depending on where you work, a ServSafe class or exam brings in $70 to $180 per student.
-
-One more student a week is roughly $300 to $780 a month.
-Over a year, that's $3,600 to $9,300.
-
-We all know this. That's why so many of us spend money on websites, SEO, Google Ads, Facebook and direct mail. All for the chance to reach one more student.
-
-But the students are already out there looking. They can't choose you if they don't find you.
-
-The free way to start is to keep your dates posted, so you're the one they can book:
-
-{button:me_link}
-
-Or do it from your phone with our free app:
-iPhone: https://apps.apple.com/us/app/fsme-scheduler/id6836046673
-Android: https://play.google.com/store/apps/details?id=com.geraldmiller.fsmeproctor",,,,,,
-top5-birmingham-claimed,Group3-Offer #2 Comparison Page,No,All,Claim_Date,14,,"{first}, 3 free months on FoodSafetyClassesNearMe.com","Thanks for claiming your Find a Proctor listing. Because you did, you're one of the first I'm telling about this.
-
-I'm building a new site for students searching for ServSafe classes in Birmingham. Instead of a long list of names, it shows the top 5 classes that fit what each student wants: in person, how soon they need it, what language.
-
-The Birmingham site goes live on or before January 1. There are only 5 spots, and the first 5 who sign up get their spot free for their first three months. Your free months start when the site goes live, not when you sign up.
-
-You've already done the first step. To qualify you also need to:
-- Offer ServSafe classes
-- Keep your upcoming classes listed and up to date
-
-Students on this site are ready to book, and the first thing they look for is your next class date. A spot with no upcoming classes goes to the next instructor in line.",,"Add your classes here:
-{claim_link}
-
-Once they're up, reply to this email and I'll hold your spot. When all 5 are taken, the Birmingham site is full, and spots fill before January 1.",,Claimed,35203:30,
 g1-indy-compare,Group1-Indy Compare Invite,No,All,Outreach 1,0,Claimed; PreBounced,"{first}, a new way for Indianapolis students to find your ServSafe class","I'm building something new for ServSafe instructors, and Indianapolis is the first city.
 
 It's called Food Safety Classes Near Me. A student answers three quick questions (in person or online, how soon they need it, classroom or a location near them), and the site shows them a few classes side by side: next date, price, location and what's included. They pick one and contact you directly.
@@ -162,7 +95,6 @@ Spots go in the order applications come in.
 Gerald Miller
 Food Safety Made Easy
 foodsafetymadeeasy.com",,,,,46204:40,
-g3-see-it,Group3-#2-Claimed-SeeIt,No,All,Claim_Date,35,,,,,,,,,
 g5-atlanta-compare,Group5-Atlanta Compare (Claimed),Yes,All,Campaign:2026-12-14,0,,"{first}, in the Christmas spirit: free for you","Ever thought you could be on a Google-ranking site for students looking for ServSafe classes in Atlanta? We're about ready to launch one for Atlanta. Here's the Indianapolis site so you can see how it works:
 https://foodsafetyclassesnearme.com/Indianapolis-IN/
 
